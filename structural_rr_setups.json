@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-16 23:34",
+  "generated_at": "2026-11-17 23:14",
   "source": "ui-headless",
-  "data_date": "2026-11-16",
+  "data_date": "2026-11-17",
   "total_setups": 0,
   "counts": {
     "current": {
       "expiry": "Nov26",
-      "dte": 7,
+      "dte": 6,
       "total": 0,
       "actionable": 0,
       "watchlist": 0
     },
     "next": {
       "expiry": "Dec26",
-      "dte": 43,
+      "dte": 42,
       "total": 0,
       "actionable": 0,
       "watchlist": 0
