@@ -1,5 +1,69 @@
 {
-  "generated_at": "2026-11-19 00:38",
-  "total_stocks": 0,
-  "strategies": []
+  "generated_at": "2026-11-19 23:19",
+  "total_stocks": 1,
+  "strategies": [
+    {
+      "symbol": "NAM-INDIA",
+      "rank": 1,
+      "status": "watchlist",
+      "setup_type": "CE Squeeze",
+      "expiry": "Nov26",
+      "dte": 4,
+      "spot_entry": 1052,
+      "strategy_name": "Long Call",
+      "strategy_short": "Long Call",
+      "lot_size": 100,
+      "legs": [
+        {
+          "action": "BUY",
+          "qty": 1,
+          "opt_type": "CALL",
+          "strike": 1060,
+          "premium": 0.25,
+          "label": "1060 CE"
+        }
+      ],
+      "net_debit_per_share": 0.25,
+      "net_credit_per_share": 0,
+      "net_debit_per_lot": 25.0,
+      "net_credit_per_lot": 0,
+      "max_profit_per_lot": 3975.44,
+      "max_loss_per_lot": 24.56,
+      "rr": 161.87,
+      "breakeven": 1060.25,
+      "prob_of_profit": 0.087,
+      "all_strategies": [
+        {
+          "name": "Long Call",
+          "rr": 161.87,
+          "max_profit_lot": 3975.44,
+          "max_loss_lot": 24.56,
+          "net_debit": 0.25,
+          "net_credit": 0,
+          "breakeven": 1060.25,
+          "prob": 0.087
+        },
+        {
+          "name": "Bull Call Spread (tight)",
+          "rr": 161.87,
+          "max_profit_lot": 3975.44,
+          "max_loss_lot": 24.56,
+          "net_debit": 0.25,
+          "net_credit": 0,
+          "breakeven": 1060.25,
+          "prob": 0.087
+        },
+        {
+          "name": "Seagull (CE)",
+          "rr": 161.87,
+          "max_profit_lot": 3975.44,
+          "max_loss_lot": 24.56,
+          "net_debit": 0.25,
+          "net_credit": 0,
+          "breakeven": 1060.25,
+          "prob": 0.087
+        }
+      ]
+    }
+  ]
 }
