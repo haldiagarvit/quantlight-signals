@@ -1,47 +1,23 @@
 {
-  "generated_at": "2026-11-19 23:19",
+  "generated_at": "2026-11-20 23:52",
   "source": "ui-headless",
-  "data_date": "2026-11-19",
-  "total_setups": 1,
+  "data_date": "2026-11-20",
+  "total_setups": 0,
   "counts": {
     "current": {
-      "expiry": "Nov26",
-      "dte": 4,
-      "total": 1,
+      "expiry": "Dec26",
+      "dte": 39,
+      "total": 0,
       "actionable": 0,
-      "watchlist": 1
+      "watchlist": 0
     },
     "next": {
-      "expiry": "Dec26",
-      "dte": 40,
+      "expiry": "Jan27",
+      "dte": 66,
       "total": 0,
       "actionable": 0,
       "watchlist": 0
     }
   },
-  "setups": [
-    {
-      "symbol": "NAM-INDIA",
-      "rank": 1,
-      "status": "watchlist",
-      "watch_reason": "Entry Missed — Watch for Retest",
-      "expiry_slot": "current",
-      "approaching": false,
-      "setup_type": "CE Squeeze",
-      "direction": "CALL",
-      "expiry": "Nov26",
-      "dte": 4,
-      "spot_entry": 1052,
-      "spot_sl": 1020.59,
-      "spot_target": 1100,
-      "spot_rr": 1.53,
-      "option_type": "CE",
-      "option_strike": 1060,
-      "option_rr": 2.68,
-      "score": 1.53,
-      "regime": "0",
-      "pattern": "neutral",
-      "ivp": 77.8
-    }
-  ]
+  "setups": []
 }
