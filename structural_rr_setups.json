@@ -1,23 +1,93 @@
 {
-  "generated_at": "2026-11-20 23:52",
+  "generated_at": "2026-11-23 23:03",
   "source": "ui-headless",
-  "data_date": "2026-11-20",
-  "total_setups": 0,
+  "data_date": "2026-11-23",
+  "total_setups": 3,
   "counts": {
     "current": {
       "expiry": "Dec26",
-      "dte": 39,
-      "total": 0,
+      "dte": 36,
+      "total": 3,
       "actionable": 0,
-      "watchlist": 0
+      "watchlist": 3
     },
     "next": {
       "expiry": "Jan27",
-      "dte": 66,
+      "dte": 63,
       "total": 0,
       "actionable": 0,
       "watchlist": 0
     }
   },
-  "setups": []
+  "setups": [
+    {
+      "symbol": "VBL",
+      "rank": 1,
+      "status": "watchlist",
+      "watch_reason": "Against the daily trend (50-day average) — Skip",
+      "expiry_slot": "current",
+      "approaching": true,
+      "setup_type": "PE Squeeze",
+      "direction": "PUT",
+      "expiry": "Dec26",
+      "dte": 36,
+      "spot_entry": 427.15,
+      "spot_sl": 435.44,
+      "spot_target": 410,
+      "spot_rr": 2.65,
+      "option_type": "PE",
+      "option_strike": 430,
+      "option_rr": 2.02,
+      "score": 2.65,
+      "regime": "0",
+      "pattern": "rug",
+      "ivp": 75
+    },
+    {
+      "symbol": "ONGC",
+      "rank": 2,
+      "status": "watchlist",
+      "watch_reason": "Poor Opt RR (1.5×) — Options too expensive",
+      "expiry_slot": "current",
+      "approaching": true,
+      "setup_type": "PE Squeeze",
+      "direction": "PUT",
+      "expiry": "Dec26",
+      "dte": 36,
+      "spot_entry": 222.85,
+      "spot_sl": 225.97,
+      "spot_target": 217,
+      "spot_rr": 2.4,
+      "option_type": "PE",
+      "option_strike": 225,
+      "option_rr": 1.47,
+      "score": 2.4,
+      "regime": "0",
+      "pattern": "rug",
+      "ivp": 77.0
+    },
+    {
+      "symbol": "GODREJCP",
+      "rank": 3,
+      "status": "watchlist",
+      "watch_reason": "Entry Missed — Watch for Retest",
+      "expiry_slot": "current",
+      "approaching": false,
+      "setup_type": "CE Squeeze",
+      "direction": "CALL",
+      "expiry": "Dec26",
+      "dte": 36,
+      "spot_entry": 912.3,
+      "spot_sl": 887.48,
+      "spot_target": 960,
+      "spot_rr": 1.91,
+      "option_type": "CE",
+      "option_strike": 920,
+      "option_rr": 2.11,
+      "score": 1.91,
+      "regime": "+1",
+      "pattern": "reverse_rug",
+      "ivp": 70.6
+    }
+  ]
 }
