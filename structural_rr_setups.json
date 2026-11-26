@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-25 22:44",
+  "generated_at": "2026-11-26 23:19",
   "source": "ui-headless",
-  "data_date": "2026-11-25",
-  "total_setups": 1,
+  "data_date": "2026-11-26",
+  "total_setups": 2,
   "counts": {
     "current": {
       "expiry": "Dec26",
-      "dte": 34,
-      "total": 1,
+      "dte": 33,
+      "total": 2,
       "actionable": 0,
-      "watchlist": 1
+      "watchlist": 2
     },
     "next": {
       "expiry": "Jan27",
-      "dte": 61,
+      "dte": 60,
       "total": 0,
       "actionable": 0,
       "watchlist": 0
@@ -21,27 +21,50 @@
   },
   "setups": [
     {
-      "symbol": "SOLARINDS",
+      "symbol": "PERSISTENT",
       "rank": 1,
       "status": "watchlist",
-      "watch_reason": "Poor Opt RR (1.3×) — Options too expensive",
+      "watch_reason": "Poor Opt RR (0.8×) — Options too expensive",
       "expiry_slot": "current",
       "approaching": false,
-      "setup_type": "PE Setup",
+      "setup_type": "CE Setup",
+      "direction": "CALL",
+      "expiry": "Dec26",
+      "dte": 33,
+      "spot_entry": 6300,
+      "spot_sl": 6162.5,
+      "spot_target": 6500,
+      "spot_rr": 1.16,
+      "option_type": "CE",
+      "option_strike": 6200,
+      "option_rr": 0.81,
+      "score": 1.16,
+      "regime": "+2",
+      "pattern": "rug",
+      "ivp": 15.9
+    },
+    {
+      "symbol": "SOLARINDS",
+      "rank": 2,
+      "status": "watchlist",
+      "watch_reason": "Entry Missed — Watch for Retest",
+      "expiry_slot": "current",
+      "approaching": false,
+      "setup_type": "PE Squeeze",
       "direction": "PUT",
       "expiry": "Dec26",
-      "dte": 34,
-      "spot_entry": 18088,
-      "spot_sl": 18509.84,
+      "dte": 33,
+      "spot_entry": 18250,
+      "spot_sl": 18654.14,
       "spot_target": 17000,
-      "spot_rr": 2.58,
+      "spot_rr": 3.8,
       "option_type": "PE",
-      "option_strike": 18000,
-      "option_rr": 1.31,
-      "score": 2.58,
+      "option_strike": 18200,
+      "option_rr": 1.48,
+      "score": 3.8,
       "regime": "-1",
-      "pattern": "neutral",
-      "ivp": 40.5
+      "pattern": "rug",
+      "ivp": 34.5
     }
   ]
 }
