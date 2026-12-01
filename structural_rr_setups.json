@@ -1,47 +1,23 @@
 {
-  "generated_at": "2026-11-30 22:47",
+  "generated_at": "2026-12-01 23:26",
   "source": "ui-headless",
-  "data_date": "2026-11-30",
-  "total_setups": 1,
+  "data_date": "2026-12-01",
+  "total_setups": 0,
   "counts": {
     "current": {
       "expiry": "Dec26",
-      "dte": 29,
-      "total": 1,
+      "dte": 28,
+      "total": 0,
       "actionable": 0,
-      "watchlist": 1
+      "watchlist": 0
     },
     "next": {
       "expiry": "Jan27",
-      "dte": 56,
+      "dte": 55,
       "total": 0,
       "actionable": 0,
       "watchlist": 0
     }
   },
-  "setups": [
-    {
-      "symbol": "GVT&D",
-      "rank": 1,
-      "status": "watchlist",
-      "watch_reason": "R:R 0.8 on the 5-day target — under 1, Skip",
-      "expiry_slot": "current",
-      "approaching": false,
-      "setup_type": "CE Setup",
-      "direction": "CALL",
-      "expiry": "Dec26",
-      "dte": 29,
-      "spot_entry": 4500,
-      "spot_sl": 4377.49,
-      "spot_target": 4600,
-      "spot_rr": 0.91,
-      "option_type": "CE",
-      "option_strike": 4450,
-      "option_rr": 0.67,
-      "score": 0.91,
-      "regime": "+2",
-      "pattern": "rev_rug_lite",
-      "ivp": 55.6
-    }
-  ]
+  "setups": []
 }

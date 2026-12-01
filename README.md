@@ -2,7 +2,7 @@
 
 Auto-generated daily by the QuantLight EOD scanner.
 
-**Last updated:** 30 Nov 2026 22:47 IST
+**Last updated:** 01 Dec 2026 23:26 IST
 
 ---
 
