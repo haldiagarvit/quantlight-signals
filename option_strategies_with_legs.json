@@ -1,5 +1,85 @@
 {
-  "generated_at": "2026-12-04 23:46",
-  "total_stocks": 0,
-  "strategies": []
+  "generated_at": "2026-12-07 22:48",
+  "total_stocks": 1,
+  "strategies": [
+    {
+      "symbol": "SAGILITY",
+      "rank": 1,
+      "status": "watchlist",
+      "setup_type": "CE Setup",
+      "expiry": "Dec26",
+      "dte": 22,
+      "spot_entry": 48,
+      "strategy_name": "Seagull (CE)",
+      "strategy_short": "Seagull",
+      "lot_size": 100,
+      "legs": [
+        {
+          "action": "BUY",
+          "qty": 1,
+          "opt_type": "CALL",
+          "strike": 47,
+          "premium": 0.4,
+          "label": "47 CE"
+        },
+        {
+          "action": "SELL",
+          "qty": 1,
+          "opt_type": "CALL",
+          "strike": 49,
+          "premium": 0.0,
+          "label": "49 CE"
+        },
+        {
+          "action": "SELL",
+          "qty": 1,
+          "opt_type": "PUT",
+          "strike": 44,
+          "premium": 0.0,
+          "label": "44 PE"
+        }
+      ],
+      "net_debit_per_share": 0.4,
+      "net_credit_per_share": 0,
+      "net_debit_per_lot": 40.0,
+      "net_credit_per_lot": 0,
+      "max_profit_per_lot": 160.11,
+      "max_loss_per_lot": 39.89,
+      "rr": 4.01,
+      "breakeven": 47.4,
+      "prob_of_profit": 0.42,
+      "all_strategies": [
+        {
+          "name": "Seagull (CE)",
+          "rr": 4.01,
+          "max_profit_lot": 160.11,
+          "max_loss_lot": 39.89,
+          "net_debit": 0.4,
+          "net_credit": 0,
+          "breakeven": 47.4,
+          "prob": 0.42
+        },
+        {
+          "name": "Bull Call Spread (tight)",
+          "rr": 4.01,
+          "max_profit_lot": 160.11,
+          "max_loss_lot": 39.89,
+          "net_debit": 0.4,
+          "net_credit": 0,
+          "breakeven": 47.4,
+          "prob": 0.42
+        },
+        {
+          "name": "Long Call",
+          "rr": 4.01,
+          "max_profit_lot": 160.08,
+          "max_loss_lot": 39.92,
+          "net_debit": 0.4,
+          "net_credit": 0,
+          "breakeven": 47.4,
+          "prob": 0.42
+        }
+      ]
+    }
+  ]
 }

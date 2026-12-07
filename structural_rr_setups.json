@@ -1,23 +1,47 @@
 {
-  "generated_at": "2026-12-04 23:46",
+  "generated_at": "2026-12-07 22:48",
   "source": "ui-headless",
-  "data_date": "2026-12-04",
-  "total_setups": 0,
+  "data_date": "2026-12-07",
+  "total_setups": 1,
   "counts": {
     "current": {
       "expiry": "Dec26",
-      "dte": 25,
-      "total": 0,
+      "dte": 22,
+      "total": 1,
       "actionable": 0,
-      "watchlist": 0
+      "watchlist": 1
     },
     "next": {
       "expiry": "Jan27",
-      "dte": 52,
+      "dte": 49,
       "total": 0,
       "actionable": 0,
       "watchlist": 0
     }
   },
-  "setups": []
+  "setups": [
+    {
+      "symbol": "SAGILITY",
+      "rank": 1,
+      "status": "watchlist",
+      "watch_reason": "R:R 1.0 on the 5-day target — under 1, Skip",
+      "expiry_slot": "current",
+      "approaching": false,
+      "setup_type": "CE Setup",
+      "direction": "CALL",
+      "expiry": "Dec26",
+      "dte": 22,
+      "spot_entry": 48,
+      "spot_sl": 46.96,
+      "spot_target": 49,
+      "spot_rr": 1.08,
+      "option_type": "CE",
+      "option_strike": 47,
+      "option_rr": 0.86,
+      "score": 1.08,
+      "regime": "+2",
+      "pattern": "rev_rug_lite",
+      "ivp": 52.4
+    }
+  ]
 }
