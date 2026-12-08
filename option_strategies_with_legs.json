@@ -1,83 +1,256 @@
 {
-  "generated_at": "2026-12-07 22:48",
-  "total_stocks": 1,
+  "generated_at": "2026-12-08 23:02",
+  "total_stocks": 2,
   "strategies": [
     {
-      "symbol": "SAGILITY",
+      "symbol": "UJJIVANSFB",
       "rank": 1,
-      "status": "watchlist",
-      "setup_type": "CE Setup",
+      "status": "actionable",
+      "setup_type": "PE Setup",
       "expiry": "Dec26",
-      "dte": 22,
-      "spot_entry": 48,
-      "strategy_name": "Seagull (CE)",
-      "strategy_short": "Seagull",
+      "dte": 21,
+      "spot_entry": 53.93,
+      "strategy_name": "Put Diagonal (~est)",
+      "strategy_short": "Diagonal",
       "lot_size": 100,
       "legs": [
         {
           "action": "BUY",
           "qty": 1,
-          "opt_type": "CALL",
-          "strike": 47,
-          "premium": 0.4,
-          "label": "47 CE"
-        },
-        {
-          "action": "SELL",
-          "qty": 1,
-          "opt_type": "CALL",
-          "strike": 49,
-          "premium": 0.0,
-          "label": "49 CE"
+          "opt_type": "PUT",
+          "strike": 55,
+          "premium": 0.75,
+          "label": "55 PE (far ~51d)"
         },
         {
           "action": "SELL",
           "qty": 1,
           "opt_type": "PUT",
-          "strike": 44,
+          "strike": 48,
           "premium": 0.0,
-          "label": "44 PE"
+          "label": "48 PE (near 21d)"
         }
       ],
-      "net_debit_per_share": 0.4,
+      "net_debit_per_share": 0.75,
       "net_credit_per_share": 0,
-      "net_debit_per_lot": 40.0,
+      "net_debit_per_lot": 75.0,
       "net_credit_per_lot": 0,
-      "max_profit_per_lot": 160.11,
-      "max_loss_per_lot": 39.89,
-      "rr": 4.01,
-      "breakeven": 47.4,
-      "prob_of_profit": 0.42,
+      "max_profit_per_lot": 595.34,
+      "max_loss_per_lot": 75.35,
+      "rr": 7.9,
+      "breakeven": 54.25,
+      "prob_of_profit": 0.572,
       "all_strategies": [
         {
-          "name": "Seagull (CE)",
-          "rr": 4.01,
-          "max_profit_lot": 160.11,
-          "max_loss_lot": 39.89,
-          "net_debit": 0.4,
+          "name": "Put Diagonal (~est)",
+          "rr": 7.9,
+          "max_profit_lot": 595.34,
+          "max_loss_lot": 75.35,
+          "net_debit": 0.75,
           "net_credit": 0,
-          "breakeven": 47.4,
-          "prob": 0.42
+          "breakeven": 54.25,
+          "prob": 0.572
         },
         {
-          "name": "Bull Call Spread (tight)",
-          "rr": 4.01,
-          "max_profit_lot": 160.11,
-          "max_loss_lot": 39.89,
-          "net_debit": 0.4,
+          "name": "Long Put",
+          "rr": 6.84,
+          "max_profit_lot": 610.72,
+          "max_loss_lot": 89.28,
+          "net_debit": 0.89,
           "net_credit": 0,
-          "breakeven": 47.4,
-          "prob": 0.42
+          "breakeven": 54.11,
+          "prob": 0.487
         },
         {
-          "name": "Long Call",
-          "rr": 4.01,
-          "max_profit_lot": 160.08,
-          "max_loss_lot": 39.92,
-          "net_debit": 0.4,
+          "name": "Bear Put Spread (at target)",
+          "rr": 6.84,
+          "max_profit_lot": 610.72,
+          "max_loss_lot": 89.28,
+          "net_debit": 0.89,
           "net_credit": 0,
-          "breakeven": 47.4,
-          "prob": 0.42
+          "breakeven": 54.11,
+          "prob": 0.487
+        },
+        {
+          "name": "Put Butterfly",
+          "rr": 6.84,
+          "max_profit_lot": 610.72,
+          "max_loss_lot": 89.28,
+          "net_debit": 0.89,
+          "net_credit": 0,
+          "breakeven": 54.11,
+          "prob": 0.487
+        },
+        {
+          "name": "Seagull",
+          "rr": 6.84,
+          "max_profit_lot": 610.72,
+          "max_loss_lot": 89.28,
+          "net_debit": 0.89,
+          "net_credit": 0,
+          "breakeven": 54.11,
+          "prob": 0.487
+        },
+        {
+          "name": "Put Ratio 1:2",
+          "rr": 4.6,
+          "max_profit_lot": 410.72,
+          "max_loss_lot": 89.28,
+          "net_debit": 0.89,
+          "net_credit": 0,
+          "breakeven": 54.11,
+          "prob": 0.487
+        },
+        {
+          "name": "Bear Put Spread (tight)",
+          "rr": 4.6,
+          "max_profit_lot": 410.72,
+          "max_loss_lot": 89.28,
+          "net_debit": 0.89,
+          "net_credit": 0,
+          "breakeven": 54.11,
+          "prob": 0.487
+        },
+        {
+          "name": "Bear Call Spread (credit)",
+          "rr": 0.01,
+          "max_profit_lot": 2.81,
+          "max_loss_lot": 497.19,
+          "net_debit": 0,
+          "net_credit": 0.03,
+          "breakeven": 55.03,
+          "prob": 0.915
+        }
+      ]
+    },
+    {
+      "symbol": "UJJIVANSFB",
+      "rank": 1,
+      "status": "watchlist",
+      "setup_type": "PE Setup",
+      "expiry": "Jan27",
+      "dte": 48,
+      "spot_entry": 53.93,
+      "strategy_name": "Put Diagonal (~est)",
+      "strategy_short": "Diagonal",
+      "lot_size": 100,
+      "legs": [
+        {
+          "action": "BUY",
+          "qty": 1,
+          "opt_type": "PUT",
+          "strike": 55,
+          "premium": 0.67,
+          "label": "55 PE (far ~78d)"
+        },
+        {
+          "action": "SELL",
+          "qty": 1,
+          "opt_type": "PUT",
+          "strike": 48,
+          "premium": 0.0,
+          "label": "48 PE (near 48d)"
+        }
+      ],
+      "net_debit_per_share": 0.67,
+      "net_credit_per_share": 0,
+      "net_debit_per_lot": 67.0,
+      "net_credit_per_lot": 0,
+      "max_profit_per_lot": 603.72,
+      "max_loss_per_lot": 66.98,
+      "rr": 9.01,
+      "breakeven": 54.33,
+      "prob_of_profit": 0.478,
+      "all_strategies": [
+        {
+          "name": "Put Diagonal (~est)",
+          "rr": 9.01,
+          "max_profit_lot": 603.72,
+          "max_loss_lot": 66.98,
+          "net_debit": 0.67,
+          "net_credit": 0,
+          "breakeven": 54.33,
+          "prob": 0.478
+        },
+        {
+          "name": "Seagull",
+          "rr": 8.16,
+          "max_profit_lot": 623.55,
+          "max_loss_lot": 76.45,
+          "net_debit": 0.76,
+          "net_credit": 0,
+          "breakeven": 54.24,
+          "prob": 0.44
+        },
+        {
+          "name": "Put Butterfly",
+          "rr": 8.16,
+          "max_profit_lot": 623.55,
+          "max_loss_lot": 76.45,
+          "net_debit": 0.76,
+          "net_credit": 0,
+          "breakeven": 54.24,
+          "prob": 0.44
+        },
+        {
+          "name": "Bear Put Spread (at target)",
+          "rr": 8.16,
+          "max_profit_lot": 623.55,
+          "max_loss_lot": 76.45,
+          "net_debit": 0.76,
+          "net_credit": 0,
+          "breakeven": 54.24,
+          "prob": 0.44
+        },
+        {
+          "name": "Long Put",
+          "rr": 8.16,
+          "max_profit_lot": 623.55,
+          "max_loss_lot": 76.45,
+          "net_debit": 0.76,
+          "net_credit": 0,
+          "breakeven": 54.24,
+          "prob": 0.44
+        },
+        {
+          "name": "Put Ratio 1:2",
+          "rr": 5.54,
+          "max_profit_lot": 423.55,
+          "max_loss_lot": 76.45,
+          "net_debit": 0.76,
+          "net_credit": 0,
+          "breakeven": 54.24,
+          "prob": 0.44
+        },
+        {
+          "name": "Bear Put Spread (tight)",
+          "rr": 5.54,
+          "max_profit_lot": 423.55,
+          "max_loss_lot": 76.45,
+          "net_debit": 0.76,
+          "net_credit": 0,
+          "breakeven": 54.24,
+          "prob": 0.44
+        },
+        {
+          "name": "Bear Call Spread (credit)",
+          "rr": 0.03,
+          "max_profit_lot": 16.26,
+          "max_loss_lot": 483.74,
+          "net_debit": 0,
+          "net_credit": 0.16,
+          "breakeven": 55.16,
+          "prob": 0.783
+        },
+        {
+          "name": "Twisted Sister",
+          "rr": 0.0,
+          "max_profit_lot": 0.0,
+          "max_loss_lot": 1000.0,
+          "net_debit": 0,
+          "net_credit": 0.0,
+          "breakeven": 48.0,
+          "prob": 0.0
         }
       ]
     }

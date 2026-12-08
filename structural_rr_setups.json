@@ -1,47 +1,70 @@
 {
-  "generated_at": "2026-12-07 22:48",
+  "generated_at": "2026-12-08 23:02",
   "source": "ui-headless",
-  "data_date": "2026-12-07",
-  "total_setups": 1,
+  "data_date": "2026-12-08",
+  "total_setups": 2,
   "counts": {
     "current": {
       "expiry": "Dec26",
-      "dte": 22,
+      "dte": 21,
       "total": 1,
-      "actionable": 0,
-      "watchlist": 1
+      "actionable": 1,
+      "watchlist": 0
     },
     "next": {
       "expiry": "Jan27",
-      "dte": 49,
-      "total": 0,
+      "dte": 48,
+      "total": 1,
       "actionable": 0,
-      "watchlist": 0
+      "watchlist": 1
     }
   },
   "setups": [
     {
-      "symbol": "SAGILITY",
+      "symbol": "UJJIVANSFB",
       "rank": 1,
-      "status": "watchlist",
-      "watch_reason": "R:R 1.0 on the 5-day target — under 1, Skip",
+      "status": "actionable",
+      "watch_reason": null,
       "expiry_slot": "current",
       "approaching": false,
-      "setup_type": "CE Setup",
-      "direction": "CALL",
+      "setup_type": "PE Setup",
+      "direction": "PUT",
       "expiry": "Dec26",
-      "dte": 22,
-      "spot_entry": 48,
-      "spot_sl": 46.96,
-      "spot_target": 49,
-      "spot_rr": 1.08,
-      "option_type": "CE",
-      "option_strike": 47,
-      "option_rr": 0.86,
-      "score": 1.08,
-      "regime": "+2",
-      "pattern": "rev_rug_lite",
-      "ivp": 52.4
+      "dte": 21,
+      "spot_entry": 53.93,
+      "spot_sl": 55.49,
+      "spot_target": 48,
+      "spot_rr": 3.8,
+      "option_type": "PE",
+      "option_strike": 55,
+      "option_rr": 2.6,
+      "score": 3.8,
+      "regime": "-1",
+      "pattern": "neutral",
+      "ivp": 28.6
+    },
+    {
+      "symbol": "UJJIVANSFB",
+      "rank": 1,
+      "status": "watchlist",
+      "watch_reason": "Poor Opt RR (1.0×) — Options too expensive",
+      "expiry_slot": "next",
+      "approaching": false,
+      "setup_type": "PE Setup",
+      "direction": "PUT",
+      "expiry": "Jan27",
+      "dte": 48,
+      "spot_entry": 53.93,
+      "spot_sl": 55.49,
+      "spot_target": 48,
+      "spot_rr": 3.8,
+      "option_type": "PE",
+      "option_strike": 55,
+      "option_rr": 0.98,
+      "score": 3.8,
+      "regime": "-1",
+      "pattern": "neutral",
+      "ivp": 28.6
     }
   ]
 }
