@@ -1,70 +1,23 @@
 {
-  "generated_at": "2026-12-08 23:02",
+  "generated_at": "2026-12-09 22:46",
   "source": "ui-headless",
-  "data_date": "2026-12-08",
-  "total_setups": 2,
+  "data_date": "2026-12-09",
+  "total_setups": 0,
   "counts": {
     "current": {
       "expiry": "Dec26",
-      "dte": 21,
-      "total": 1,
-      "actionable": 1,
+      "dte": 20,
+      "total": 0,
+      "actionable": 0,
       "watchlist": 0
     },
     "next": {
       "expiry": "Jan27",
-      "dte": 48,
-      "total": 1,
+      "dte": 47,
+      "total": 0,
       "actionable": 0,
-      "watchlist": 1
+      "watchlist": 0
     }
   },
-  "setups": [
-    {
-      "symbol": "UJJIVANSFB",
-      "rank": 1,
-      "status": "actionable",
-      "watch_reason": null,
-      "expiry_slot": "current",
-      "approaching": false,
-      "setup_type": "PE Setup",
-      "direction": "PUT",
-      "expiry": "Dec26",
-      "dte": 21,
-      "spot_entry": 53.93,
-      "spot_sl": 55.49,
-      "spot_target": 48,
-      "spot_rr": 3.8,
-      "option_type": "PE",
-      "option_strike": 55,
-      "option_rr": 2.6,
-      "score": 3.8,
-      "regime": "-1",
-      "pattern": "neutral",
-      "ivp": 28.6
-    },
-    {
-      "symbol": "UJJIVANSFB",
-      "rank": 1,
-      "status": "watchlist",
-      "watch_reason": "Poor Opt RR (1.0×) — Options too expensive",
-      "expiry_slot": "next",
-      "approaching": false,
-      "setup_type": "PE Setup",
-      "direction": "PUT",
-      "expiry": "Jan27",
-      "dte": 48,
-      "spot_entry": 53.93,
-      "spot_sl": 55.49,
-      "spot_target": 48,
-      "spot_rr": 3.8,
-      "option_type": "PE",
-      "option_strike": 55,
-      "option_rr": 0.98,
-      "score": 3.8,
-      "regime": "-1",
-      "pattern": "neutral",
-      "ivp": 28.6
-    }
-  ]
+  "setups": []
 }
