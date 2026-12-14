@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 22:30",
+  "generated_at": "2026-12-14 23:17",
   "total_stocks": 1,
   "strategies": [
     {
@@ -8,7 +8,7 @@
       "status": "watchlist",
       "setup_type": "CE Setup",
       "expiry": "Dec26",
-      "dte": 18,
+      "dte": 15,
       "spot_entry": 1260,
       "strategy_name": "Seagull (CE)",
       "strategy_short": "Seagull",
@@ -19,7 +19,7 @@
           "qty": 1,
           "opt_type": "CALL",
           "strike": 1260,
-          "premium": 5.04,
+          "premium": 4.12,
           "label": "1260 CE"
         },
         {
@@ -27,7 +27,7 @@
           "qty": 1,
           "opt_type": "CALL",
           "strike": 1300,
-          "premium": 0.01,
+          "premium": 0.0,
           "label": "1300 CE"
         },
         {
@@ -39,45 +39,45 @@
           "label": "1180 PE"
         }
       ],
-      "net_debit_per_share": 5.04,
+      "net_debit_per_share": 4.12,
       "net_credit_per_share": 0,
-      "net_debit_per_lot": 504.0,
+      "net_debit_per_lot": 412.0,
       "net_credit_per_lot": 0,
-      "max_profit_per_lot": 3496.43,
-      "max_loss_per_lot": 503.57,
-      "rr": 6.94,
-      "breakeven": 1265.04,
-      "prob_of_profit": 0.329,
+      "max_profit_per_lot": 3587.91,
+      "max_loss_per_lot": 412.09,
+      "rr": 8.71,
+      "breakeven": 1264.12,
+      "prob_of_profit": 0.313,
       "all_strategies": [
         {
           "name": "Seagull (CE)",
-          "rr": 6.94,
-          "max_profit_lot": 3496.43,
-          "max_loss_lot": 503.57,
-          "net_debit": 5.04,
+          "rr": 8.71,
+          "max_profit_lot": 3587.91,
+          "max_loss_lot": 412.09,
+          "net_debit": 4.12,
           "net_credit": 0,
-          "breakeven": 1265.04,
-          "prob": 0.329
+          "breakeven": 1264.12,
+          "prob": 0.313
         },
         {
           "name": "Bull Call Spread (tight)",
-          "rr": 6.94,
-          "max_profit_lot": 3496.43,
-          "max_loss_lot": 503.57,
-          "net_debit": 5.04,
+          "rr": 8.71,
+          "max_profit_lot": 3587.91,
+          "max_loss_lot": 412.09,
+          "net_debit": 4.12,
           "net_credit": 0,
-          "breakeven": 1265.04,
-          "prob": 0.329
+          "breakeven": 1264.12,
+          "prob": 0.313
         },
         {
           "name": "Long Call",
-          "rr": 6.93,
-          "max_profit_lot": 3495.64,
-          "max_loss_lot": 504.36,
-          "net_debit": 5.04,
+          "rr": 8.7,
+          "max_profit_lot": 3587.7,
+          "max_loss_lot": 412.3,
+          "net_debit": 4.12,
           "net_credit": 0,
-          "breakeven": 1265.04,
-          "prob": 0.329
+          "breakeven": 1264.12,
+          "prob": 0.313
         }
       ]
     }
