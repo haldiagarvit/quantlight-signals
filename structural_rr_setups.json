@@ -1,47 +1,23 @@
 {
-  "generated_at": "2026-12-14 23:17",
+  "generated_at": "2026-12-15 22:58",
   "source": "ui-headless",
-  "data_date": "2026-12-14",
-  "total_setups": 1,
+  "data_date": "2026-12-15",
+  "total_setups": 0,
   "counts": {
     "current": {
       "expiry": "Dec26",
-      "dte": 15,
-      "total": 1,
+      "dte": 14,
+      "total": 0,
       "actionable": 0,
-      "watchlist": 1
+      "watchlist": 0
     },
     "next": {
       "expiry": "Jan27",
-      "dte": 42,
+      "dte": 41,
       "total": 0,
       "actionable": 0,
       "watchlist": 0
     }
   },
-  "setups": [
-    {
-      "symbol": "ZYDUSLIFE",
-      "rank": 1,
-      "status": "watchlist",
-      "watch_reason": "Poor Opt RR (1.3×) — Options too expensive",
-      "expiry_slot": "current",
-      "approaching": false,
-      "setup_type": "CE Setup",
-      "direction": "CALL",
-      "expiry": "Dec26",
-      "dte": 15,
-      "spot_entry": 1260,
-      "spot_sl": 1237.46,
-      "spot_target": 1300,
-      "spot_rr": 1.65,
-      "option_type": "CE",
-      "option_strike": 1260,
-      "option_rr": 1.25,
-      "score": 1.65,
-      "regime": "+2",
-      "pattern": "rug_lite",
-      "ivp": 44.4
-    }
-  ]
+  "setups": []
 }
