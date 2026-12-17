@@ -1,70 +1,23 @@
 {
-  "generated_at": "2026-12-16 23:56",
+  "generated_at": "2026-12-18 00:07",
   "source": "ui-headless",
-  "data_date": "2026-12-16",
-  "total_setups": 2,
+  "data_date": "2026-12-17",
+  "total_setups": 0,
   "counts": {
     "current": {
       "expiry": "Dec26",
-      "dte": 13,
-      "total": 2,
-      "actionable": 1,
-      "watchlist": 1
+      "dte": 11,
+      "total": 0,
+      "actionable": 0,
+      "watchlist": 0
     },
     "next": {
       "expiry": "Jan27",
-      "dte": 40,
+      "dte": 38,
       "total": 0,
       "actionable": 0,
       "watchlist": 0
     }
   },
-  "setups": [
-    {
-      "symbol": "PNB",
-      "rank": 1,
-      "status": "watchlist",
-      "watch_reason": "Against the daily trend (50-day average) — Skip",
-      "expiry_slot": "current",
-      "approaching": true,
-      "setup_type": "PE Squeeze",
-      "direction": "PUT",
-      "expiry": "Dec26",
-      "dte": 13,
-      "spot_entry": 143.1,
-      "spot_sl": 146.34,
-      "spot_target": 136,
-      "spot_rr": 2.91,
-      "option_type": "PE",
-      "option_strike": 145,
-      "option_rr": 1.92,
-      "score": 2.91,
-      "regime": "+2",
-      "pattern": "rug",
-      "ivp": 72.6
-    },
-    {
-      "symbol": "ICICIGI",
-      "rank": 2,
-      "status": "actionable",
-      "watch_reason": null,
-      "expiry_slot": "current",
-      "approaching": true,
-      "setup_type": "PE Squeeze",
-      "direction": "PUT",
-      "expiry": "Dec26",
-      "dte": 13,
-      "spot_entry": 1660,
-      "spot_sl": 1688.69,
-      "spot_target": 1600,
-      "spot_rr": 2.09,
-      "option_type": "PE",
-      "option_strike": 1660,
-      "option_rr": 1.72,
-      "score": 2.09,
-      "regime": "0",
-      "pattern": "neutral",
-      "ivp": 43.3
-    }
-  ]
+  "setups": []
 }
