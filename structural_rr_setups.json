@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-18 00:07",
+  "generated_at": "2026-12-18 22:35",
   "source": "ui-headless",
-  "data_date": "2026-12-17",
-  "total_setups": 0,
+  "data_date": "2026-12-18",
+  "total_setups": 1,
   "counts": {
     "current": {
       "expiry": "Dec26",
       "dte": 11,
-      "total": 0,
-      "actionable": 0,
+      "total": 1,
+      "actionable": 1,
       "watchlist": 0
     },
     "next": {
@@ -19,5 +19,29 @@
       "watchlist": 0
     }
   },
-  "setups": []
+  "setups": [
+    {
+      "symbol": "SAIL",
+      "rank": 1,
+      "status": "actionable",
+      "watch_reason": null,
+      "expiry_slot": "current",
+      "approaching": true,
+      "setup_type": "PE Squeeze",
+      "direction": "PUT",
+      "expiry": "Dec26",
+      "dte": 11,
+      "spot_entry": 157.17,
+      "spot_sl": 160.34,
+      "spot_target": 150,
+      "spot_rr": 2.96,
+      "option_type": "PE",
+      "option_strike": 155,
+      "option_rr": 3.13,
+      "score": 2.96,
+      "regime": "-1",
+      "pattern": "rug",
+      "ivp": 1.6
+    }
+  ]
 }

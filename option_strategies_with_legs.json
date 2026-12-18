@@ -1,5 +1,117 @@
 {
-  "generated_at": "2026-12-18 00:07",
-  "total_stocks": 0,
-  "strategies": []
+  "generated_at": "2026-12-18 22:35",
+  "total_stocks": 1,
+  "strategies": [
+    {
+      "symbol": "SAIL",
+      "rank": 1,
+      "status": "actionable",
+      "setup_type": "PE Squeeze",
+      "expiry": "Dec26",
+      "dte": 11,
+      "spot_entry": 157.17,
+      "strategy_name": "Bear Put Spread (tight)",
+      "strategy_short": "Bear Spread (tight)",
+      "lot_size": 100,
+      "legs": [
+        {
+          "action": "BUY",
+          "qty": 1,
+          "opt_type": "PUT",
+          "strike": 155,
+          "premium": 0.02,
+          "label": "155 PE"
+        },
+        {
+          "action": "SELL",
+          "qty": 1,
+          "opt_type": "PUT",
+          "strike": 150,
+          "premium": 0.0,
+          "label": "150 PE"
+        }
+      ],
+      "net_debit_per_share": 0.02,
+      "net_credit_per_share": 0,
+      "net_debit_per_lot": 2.0,
+      "net_credit_per_lot": 0,
+      "max_profit_per_lot": 498.2,
+      "max_loss_per_lot": 1.8,
+      "rr": 276.33,
+      "breakeven": 154.98,
+      "prob_of_profit": 0.033,
+      "all_strategies": [
+        {
+          "name": "Bear Put Spread (tight)",
+          "rr": 276.33,
+          "max_profit_lot": 498.2,
+          "max_loss_lot": 1.8,
+          "net_debit": 0.02,
+          "net_credit": 0,
+          "breakeven": 154.98,
+          "prob": 0.033
+        },
+        {
+          "name": "Bear Put Spread (at target)",
+          "rr": 276.33,
+          "max_profit_lot": 498.2,
+          "max_loss_lot": 1.8,
+          "net_debit": 0.02,
+          "net_credit": 0,
+          "breakeven": 154.98,
+          "prob": 0.033
+        },
+        {
+          "name": "Seagull",
+          "rr": 276.33,
+          "max_profit_lot": 498.2,
+          "max_loss_lot": 1.8,
+          "net_debit": 0.02,
+          "net_credit": 0,
+          "breakeven": 154.98,
+          "prob": 0.033
+        },
+        {
+          "name": "Long Put",
+          "rr": 276.33,
+          "max_profit_lot": 498.2,
+          "max_loss_lot": 1.8,
+          "net_debit": 0.02,
+          "net_credit": 0,
+          "breakeven": 154.98,
+          "prob": 0.033
+        },
+        {
+          "name": "Put Diagonal (~est)",
+          "rr": 27.9,
+          "max_profit_lot": 393.73,
+          "max_loss_lot": 14.11,
+          "net_debit": 0.14,
+          "net_credit": 0,
+          "breakeven": 154.86,
+          "prob": 0.027
+        },
+        {
+          "name": "Bear Call Spread (credit)",
+          "rr": 0.0,
+          "max_profit_lot": 1.82,
+          "max_loss_lot": 498.18,
+          "net_debit": 0,
+          "net_credit": 0.02,
+          "breakeven": 160.02,
+          "prob": 0.968
+        },
+        {
+          "name": "Twisted Sister",
+          "rr": 0.0,
+          "max_profit_lot": 0.0,
+          "max_loss_lot": 1000.0,
+          "net_debit": 0,
+          "net_credit": 0.0,
+          "breakeven": 150.0,
+          "prob": 0.0
+        }
+      ]
+    }
+  ]
 }
