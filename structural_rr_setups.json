@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-18 22:35",
+  "generated_at": "2026-12-21 23:42",
   "source": "ui-headless",
-  "data_date": "2026-12-18",
+  "data_date": "2026-12-21",
   "total_setups": 1,
   "counts": {
     "current": {
       "expiry": "Dec26",
-      "dte": 11,
+      "dte": 8,
       "total": 1,
       "actionable": 1,
       "watchlist": 0
     },
     "next": {
       "expiry": "Jan27",
-      "dte": 38,
+      "dte": 35,
       "total": 0,
       "actionable": 0,
       "watchlist": 0
@@ -21,27 +21,27 @@
   },
   "setups": [
     {
-      "symbol": "SAIL",
+      "symbol": "TIINDIA",
       "rank": 1,
       "status": "actionable",
       "watch_reason": null,
       "expiry_slot": "current",
-      "approaching": true,
-      "setup_type": "PE Squeeze",
+      "approaching": false,
+      "setup_type": "PE Setup",
       "direction": "PUT",
       "expiry": "Dec26",
-      "dte": 11,
-      "spot_entry": 157.17,
-      "spot_sl": 160.34,
-      "spot_target": 150,
-      "spot_rr": 2.96,
+      "dte": 8,
+      "spot_entry": 2062.4,
+      "spot_sl": 2109.88,
+      "spot_target": 1950,
+      "spot_rr": 2.37,
       "option_type": "PE",
-      "option_strike": 155,
-      "option_rr": 3.13,
-      "score": 2.96,
+      "option_strike": 2060,
+      "option_rr": 2.85,
+      "score": 2.37,
       "regime": "-1",
-      "pattern": "rug",
-      "ivp": 1.6
+      "pattern": "neutral",
+      "ivp": 27.0
     }
   ]
 }
