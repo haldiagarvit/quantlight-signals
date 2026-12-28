@@ -1,382 +1,486 @@
 {
-  "generated_at": "2026-12-24 23:04",
-  "total_stocks": 6,
+  "generated_at": "2026-12-28 23:09",
+  "total_stocks": 5,
   "strategies": [
     {
-      "symbol": "INDHOTEL",
-      "rank": 2,
-      "status": "watchlist",
-      "setup_type": "PE Squeeze",
-      "expiry": "Dec26",
-      "dte": 5,
-      "spot_entry": 880,
-      "strategy_name": "Long Put",
-      "strategy_short": "Long Put",
-      "lot_size": 100,
-      "legs": [
-        {
-          "action": "BUY",
-          "qty": 1,
-          "opt_type": "PUT",
-          "strike": 880,
-          "premium": 1.69,
-          "label": "880 PE"
-        }
-      ],
-      "net_debit_per_share": 1.69,
-      "net_credit_per_share": 0,
-      "net_debit_per_lot": 169.0,
-      "net_credit_per_lot": 0,
-      "max_profit_per_lot": 3831.43,
-      "max_loss_per_lot": 168.57,
-      "rr": 22.73,
-      "breakeven": 878.31,
-      "prob_of_profit": 0.317,
-      "all_strategies": [
-        {
-          "name": "Long Put",
-          "rr": 22.73,
-          "max_profit_lot": 3831.43,
-          "max_loss_lot": 168.57,
-          "net_debit": 1.69,
-          "net_credit": 0,
-          "breakeven": 878.31,
-          "prob": 0.317
-        },
-        {
-          "name": "Bear Put Spread (tight)",
-          "rr": 22.73,
-          "max_profit_lot": 3831.43,
-          "max_loss_lot": 168.57,
-          "net_debit": 1.69,
-          "net_credit": 0,
-          "breakeven": 878.31,
-          "prob": 0.317
-        },
-        {
-          "name": "Bear Put Spread (at target)",
-          "rr": 22.73,
-          "max_profit_lot": 3831.43,
-          "max_loss_lot": 168.57,
-          "net_debit": 1.69,
-          "net_credit": 0,
-          "breakeven": 878.31,
-          "prob": 0.317
-        },
-        {
-          "name": "Seagull",
-          "rr": 22.73,
-          "max_profit_lot": 3831.43,
-          "max_loss_lot": 168.57,
-          "net_debit": 1.69,
-          "net_credit": 0,
-          "breakeven": 878.31,
-          "prob": 0.317
-        },
-        {
-          "name": "Put Butterfly",
-          "rr": 22.73,
-          "max_profit_lot": 3831.43,
-          "max_loss_lot": 168.57,
-          "net_debit": 1.69,
-          "net_credit": 0,
-          "breakeven": 878.31,
-          "prob": 0.317
-        },
-        {
-          "name": "Put Ratio 1:2",
-          "rr": 10.87,
-          "max_profit_lot": 1831.44,
-          "max_loss_lot": 168.56,
-          "net_debit": 1.69,
-          "net_credit": 0,
-          "breakeven": 878.31,
-          "prob": 0.317
-        },
-        {
-          "name": "Put Diagonal (~est)",
-          "rr": 9.81,
-          "max_profit_lot": 3135.62,
-          "max_loss_lot": 319.52,
-          "net_debit": 3.2,
-          "net_credit": 0,
-          "breakeven": 876.8,
-          "prob": 0.22
-        },
-        {
-          "name": "Put Calendar (~est)",
-          "rr": 1.07,
-          "max_profit_lot": 160.85,
-          "max_loss_lot": 150.95,
-          "net_debit": 1.51,
-          "net_credit": 0,
-          "breakeven": 880,
-          "prob": 0.45
-        },
-        {
-          "name": "Bear Call Spread (credit)",
-          "rr": 0.14,
-          "max_profit_lot": 246.87,
-          "max_loss_lot": 1753.13,
-          "net_debit": 0,
-          "net_credit": 2.47,
-          "breakeven": 882.47,
-          "prob": 0.629
-        },
-        {
-          "name": "Put Backspread",
-          "rr": 0.09,
-          "max_profit_lot": 168.56,
-          "max_loss_lot": 1831.44,
-          "net_debit": 0,
-          "net_credit": 1.69,
-          "breakeven": 841.69,
-          "prob": 0.0
-        },
-        {
-          "name": "Twisted Sister",
-          "rr": 0.0,
-          "max_profit_lot": 0.0,
-          "max_loss_lot": 4000.0,
-          "net_debit": 0,
-          "net_credit": 0.0,
-          "breakeven": 840.0,
-          "prob": 0.0
-        }
-      ]
-    },
-    {
-      "symbol": "OBEROIRLTY",
-      "rank": 3,
-      "status": "watchlist",
-      "setup_type": "PE Squeeze",
-      "expiry": "Dec26",
-      "dte": 5,
-      "spot_entry": 1760,
-      "strategy_name": "Long Put",
-      "strategy_short": "Long Put",
-      "lot_size": 500,
-      "legs": [
-        {
-          "action": "BUY",
-          "qty": 1,
-          "opt_type": "PUT",
-          "strike": 1760,
-          "premium": 3.37,
-          "label": "1760 PE"
-        }
-      ],
-      "net_debit_per_share": 3.37,
-      "net_credit_per_share": 0,
-      "net_debit_per_lot": 1685.0,
-      "net_credit_per_lot": 0,
-      "max_profit_per_lot": 38314.33,
-      "max_loss_per_lot": 1685.67,
-      "rr": 22.73,
-      "breakeven": 1756.63,
-      "prob_of_profit": 0.317,
-      "all_strategies": [
-        {
-          "name": "Long Put",
-          "rr": 22.73,
-          "max_profit_lot": 38314.33,
-          "max_loss_lot": 1685.67,
-          "net_debit": 3.37,
-          "net_credit": 0,
-          "breakeven": 1756.63,
-          "prob": 0.317
-        },
-        {
-          "name": "Bear Put Spread (at target)",
-          "rr": 22.73,
-          "max_profit_lot": 38314.33,
-          "max_loss_lot": 1685.67,
-          "net_debit": 3.37,
-          "net_credit": 0,
-          "breakeven": 1756.63,
-          "prob": 0.317
-        },
-        {
-          "name": "Seagull",
-          "rr": 22.73,
-          "max_profit_lot": 38314.33,
-          "max_loss_lot": 1685.67,
-          "net_debit": 3.37,
-          "net_credit": 0,
-          "breakeven": 1756.63,
-          "prob": 0.317
-        },
-        {
-          "name": "Put Butterfly",
-          "rr": 22.73,
-          "max_profit_lot": 38314.33,
-          "max_loss_lot": 1685.67,
-          "net_debit": 3.37,
-          "net_credit": 0,
-          "breakeven": 1756.63,
-          "prob": 0.317
-        },
-        {
-          "name": "Bear Put Spread (tight)",
-          "rr": 16.8,
-          "max_profit_lot": 28314.33,
-          "max_loss_lot": 1685.67,
-          "net_debit": 3.37,
-          "net_credit": 0,
-          "breakeven": 1756.63,
-          "prob": 0.317
-        },
-        {
-          "name": "Put Ratio 1:2",
-          "rr": 10.87,
-          "max_profit_lot": 18314.38,
-          "max_loss_lot": 1685.62,
-          "net_debit": 3.37,
-          "net_credit": 0,
-          "breakeven": 1756.63,
-          "prob": 0.317
-        },
-        {
-          "name": "Put Diagonal (~est)",
-          "rr": 9.81,
-          "max_profit_lot": 31356.22,
-          "max_loss_lot": 3195.2,
-          "net_debit": 6.39,
-          "net_credit": 0,
-          "breakeven": 1753.61,
-          "prob": 0.22
-        },
-        {
-          "name": "Put Calendar (~est)",
-          "rr": 1.07,
-          "max_profit_lot": 1608.45,
-          "max_loss_lot": 1509.53,
-          "net_debit": 3.02,
-          "net_credit": 0,
-          "breakeven": 1760,
-          "prob": 0.45
-        },
-        {
-          "name": "Bear Call Spread (credit)",
-          "rr": 0.09,
-          "max_profit_lot": 2468.89,
-          "max_loss_lot": 27531.11,
-          "net_debit": 0,
-          "net_credit": 4.94,
-          "breakeven": 1764.94,
-          "prob": 0.629
-        },
-        {
-          "name": "Put Backspread",
-          "rr": 0.09,
-          "max_profit_lot": 1685.62,
-          "max_loss_lot": 18314.38,
-          "net_debit": 0,
-          "net_credit": 3.37,
-          "breakeven": 1683.37,
-          "prob": 0.0
-        },
-        {
-          "name": "Twisted Sister",
-          "rr": 0.0,
-          "max_profit_lot": 0.0,
-          "max_loss_lot": 20000.0,
-          "net_debit": 0,
-          "net_credit": 0.0,
-          "breakeven": 1680.0,
-          "prob": 0.0
-        }
-      ]
-    },
-    {
-      "symbol": "BANKINDIA",
+      "symbol": "SAIL",
       "rank": 1,
       "status": "watchlist",
-      "setup_type": "CE Squeeze",
-      "expiry": "Dec26",
-      "dte": 5,
-      "spot_entry": 162.2,
-      "strategy_name": "Seagull (CE)",
-      "strategy_short": "Seagull",
-      "lot_size": 7200,
+      "setup_type": "PE Setup",
+      "expiry": "Jan27",
+      "dte": 28,
+      "spot_entry": 149.8,
+      "strategy_name": "Put Calendar (~est)",
+      "strategy_short": "Calendar",
+      "lot_size": 100,
       "legs": [
-        {
-          "action": "BUY",
-          "qty": 1,
-          "opt_type": "CALL",
-          "strike": 160,
-          "premium": 2.34,
-          "label": "160 CE"
-        },
-        {
-          "action": "SELL",
-          "qty": 1,
-          "opt_type": "CALL",
-          "strike": 170,
-          "premium": -0.0,
-          "label": "170 CE"
-        },
         {
           "action": "SELL",
           "qty": 1,
           "opt_type": "PUT",
           "strike": 150,
-          "premium": 0.0,
-          "label": "150 PE"
+          "premium": 0.58,
+          "label": "150 PE (near 28d)"
+        },
+        {
+          "action": "BUY",
+          "qty": 1,
+          "opt_type": "PUT",
+          "strike": 150,
+          "premium": 0.63,
+          "label": "150 PE (far ~58d)"
         }
       ],
-      "net_debit_per_share": 2.34,
+      "net_debit_per_share": 0.05,
       "net_credit_per_share": 0,
-      "net_debit_per_lot": 16848.0,
+      "net_debit_per_lot": 5.0,
       "net_credit_per_lot": 0,
-      "max_profit_per_lot": 55120.49,
-      "max_loss_per_lot": 16879.51,
-      "rr": 3.27,
-      "breakeven": 162.34,
-      "prob_of_profit": 0.499,
+      "max_profit_per_lot": 53.63,
+      "max_loss_per_lot": 5.22,
+      "rr": 10.27,
+      "breakeven": 150,
+      "prob_of_profit": 0.45,
       "all_strategies": [
         {
-          "name": "Seagull (CE)",
-          "rr": 3.27,
-          "max_profit_lot": 55120.49,
-          "max_loss_lot": 16879.51,
-          "net_debit": 2.34,
+          "name": "Put Calendar (~est)",
+          "rr": 10.27,
+          "max_profit_lot": 53.63,
+          "max_loss_lot": 5.22,
+          "net_debit": 0.05,
           "net_credit": 0,
-          "breakeven": 162.34,
-          "prob": 0.499
+          "breakeven": 150,
+          "prob": 0.45
         },
         {
-          "name": "Long Call",
-          "rr": 2.2,
-          "max_profit_lot": 37120.49,
-          "max_loss_lot": 16879.51,
-          "net_debit": 2.34,
+          "name": "Seagull",
+          "rr": 16.19,
+          "max_profit_lot": 941.84,
+          "max_loss_lot": 58.16,
+          "net_debit": 0.58,
           "net_credit": 0,
-          "breakeven": 162.34,
-          "prob": 0.499
+          "breakeven": 149.42,
+          "prob": 0.296
         },
         {
-          "name": "Bull Call Spread (tight)",
-          "rr": 1.13,
-          "max_profit_lot": 19126.24,
-          "max_loss_lot": 16873.76,
-          "net_debit": 2.34,
+          "name": "Put Butterfly",
+          "rr": 16.19,
+          "max_profit_lot": 941.84,
+          "max_loss_lot": 58.16,
+          "net_debit": 0.58,
           "net_credit": 0,
-          "breakeven": 162.34,
-          "prob": 0.499
+          "breakeven": 149.42,
+          "prob": 0.296
+        },
+        {
+          "name": "Bear Put Spread (at target)",
+          "rr": 16.19,
+          "max_profit_lot": 941.84,
+          "max_loss_lot": 58.16,
+          "net_debit": 0.58,
+          "net_credit": 0,
+          "breakeven": 149.42,
+          "prob": 0.296
+        },
+        {
+          "name": "Long Put",
+          "rr": 16.19,
+          "max_profit_lot": 941.84,
+          "max_loss_lot": 58.16,
+          "net_debit": 0.58,
+          "net_credit": 0,
+          "breakeven": 149.42,
+          "prob": 0.296
+        },
+        {
+          "name": "Put Diagonal (~est)",
+          "rr": 13.52,
+          "max_profit_lot": 856.69,
+          "max_loss_lot": 63.38,
+          "net_debit": 0.63,
+          "net_credit": 0,
+          "breakeven": 149.37,
+          "prob": 0.287
+        },
+        {
+          "name": "Put Ratio 1:2",
+          "rr": 7.66,
+          "max_profit_lot": 442.25,
+          "max_loss_lot": 57.75,
+          "net_debit": 0.58,
+          "net_credit": 0,
+          "breakeven": 149.42,
+          "prob": 0.296
+        },
+        {
+          "name": "Bear Put Spread (tight)",
+          "rr": 7.63,
+          "max_profit_lot": 442.05,
+          "max_loss_lot": 57.95,
+          "net_debit": 0.58,
+          "net_credit": 0,
+          "breakeven": 149.42,
+          "prob": 0.296
+        },
+        {
+          "name": "Bear Call Spread (credit)",
+          "rr": 0.29,
+          "max_profit_lot": 111.42,
+          "max_loss_lot": 388.58,
+          "net_debit": 0,
+          "net_credit": 1.11,
+          "breakeven": 151.11,
+          "prob": 0.609
+        },
+        {
+          "name": "Put Backspread",
+          "rr": 0.13,
+          "max_profit_lot": 57.75,
+          "max_loss_lot": 442.25,
+          "net_debit": 0,
+          "net_credit": 0.58,
+          "breakeven": 140.58,
+          "prob": 0.0
+        },
+        {
+          "name": "Twisted Sister",
+          "rr": 0.0,
+          "max_profit_lot": 1.35,
+          "max_loss_lot": 998.65,
+          "net_debit": 0,
+          "net_credit": 0.01,
+          "breakeven": 139.99,
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "symbol": "HEROMOTOCO",
+      "rank": 2,
+      "status": "watchlist",
+      "setup_type": "PE Squeeze",
+      "expiry": "Jan27",
+      "dte": 28,
+      "spot_entry": 5250,
+      "strategy_name": "Put Butterfly",
+      "strategy_short": "Butterfly",
+      "lot_size": 300,
+      "legs": [
+        {
+          "action": "BUY",
+          "qty": 1,
+          "opt_type": "PUT",
+          "strike": 5200,
+          "premium": 5.45,
+          "label": "5200 PE"
+        },
+        {
+          "action": "SELL",
+          "qty": 2,
+          "opt_type": "PUT",
+          "strike": 5000,
+          "premium": 0.0,
+          "label": "5000 PE"
+        },
+        {
+          "action": "BUY",
+          "qty": 1,
+          "opt_type": "PUT",
+          "strike": 4900,
+          "premium": 0.0,
+          "label": "4900 PE"
+        }
+      ],
+      "net_debit_per_share": 5.45,
+      "net_credit_per_share": 0,
+      "net_debit_per_lot": 1635.0,
+      "net_credit_per_lot": 0,
+      "max_profit_per_lot": 58365.22,
+      "max_loss_per_lot": 1634.78,
+      "rr": 35.7,
+      "breakeven": 5194.55,
+      "prob_of_profit": 0.131,
+      "all_strategies": [
+        {
+          "name": "Put Butterfly",
+          "rr": 35.7,
+          "max_profit_lot": 58365.22,
+          "max_loss_lot": 1634.78,
+          "net_debit": 5.45,
+          "net_credit": 0,
+          "breakeven": 5194.55,
+          "prob": 0.131
+        },
+        {
+          "name": "Seagull",
+          "rr": 35.7,
+          "max_profit_lot": 58365.01,
+          "max_loss_lot": 1634.99,
+          "net_debit": 5.45,
+          "net_credit": 0,
+          "breakeven": 5194.55,
+          "prob": 0.131
+        },
+        {
+          "name": "Bear Put Spread (tight)",
+          "rr": 35.7,
+          "max_profit_lot": 58364.97,
+          "max_loss_lot": 1635.03,
+          "net_debit": 5.45,
+          "net_credit": 0,
+          "breakeven": 5194.55,
+          "prob": 0.131
+        },
+        {
+          "name": "Bear Put Spread (at target)",
+          "rr": 35.7,
+          "max_profit_lot": 58364.97,
+          "max_loss_lot": 1635.03,
+          "net_debit": 5.45,
+          "net_credit": 0,
+          "breakeven": 5194.55,
+          "prob": 0.131
+        },
+        {
+          "name": "Long Put",
+          "rr": 35.69,
+          "max_profit_lot": 58364.72,
+          "max_loss_lot": 1635.28,
+          "net_debit": 5.45,
+          "net_credit": 0,
+          "breakeven": 5194.55,
+          "prob": 0.131
+        },
+        {
+          "name": "Put Ratio 1:2",
+          "rr": 18.53,
+          "max_profit_lot": 28463.96,
+          "max_loss_lot": 1536.04,
+          "net_debit": 5.12,
+          "net_credit": 0,
+          "breakeven": 5194.88,
+          "prob": 0.132
+        },
+        {
+          "name": "Put Diagonal (~est)",
+          "rr": 18.93,
+          "max_profit_lot": 49156.95,
+          "max_loss_lot": 2597.41,
+          "net_debit": 8.66,
+          "net_credit": 0,
+          "breakeven": 5191.34,
+          "prob": 0.122
+        },
+        {
+          "name": "Put Calendar (~est)",
+          "rr": 0.8,
+          "max_profit_lot": 765.75,
+          "max_loss_lot": 962.38,
+          "net_debit": 3.21,
+          "net_credit": 0,
+          "breakeven": 5200,
+          "prob": 0.45
+        },
+        {
+          "name": "Bear Call Spread (credit)",
+          "rr": 0.21,
+          "max_profit_lot": 5200.48,
+          "max_loss_lot": 24799.52,
+          "net_debit": 0,
+          "net_credit": 17.33,
+          "breakeven": 5317.33,
+          "prob": 0.715
+        },
+        {
+          "name": "Put Backspread",
+          "rr": 0.05,
+          "max_profit_lot": 1536.04,
+          "max_loss_lot": 28463.96,
+          "net_debit": 0,
+          "net_credit": 5.12,
+          "breakeven": 5005.12,
+          "prob": 0.0
+        },
+        {
+          "name": "Twisted Sister",
+          "rr": 0.0,
+          "max_profit_lot": 8.78,
+          "max_loss_lot": 59991.22,
+          "net_debit": 0,
+          "net_credit": 0.03,
+          "breakeven": 4999.97,
+          "prob": 0.0
+        }
+      ]
+    },
+    {
+      "symbol": "HEROMOTOCO",
+      "rank": 1,
+      "status": "watchlist",
+      "setup_type": "PE Squeeze",
+      "expiry": "Feb27",
+      "dte": 57,
+      "spot_entry": 5250,
+      "strategy_name": "Seagull",
+      "strategy_short": "Seagull",
+      "lot_size": 300,
+      "legs": [
+        {
+          "action": "BUY",
+          "qty": 1,
+          "opt_type": "PUT",
+          "strike": 5200,
+          "premium": 8.59,
+          "label": "5200 PE"
+        },
+        {
+          "action": "SELL",
+          "qty": 1,
+          "opt_type": "PUT",
+          "strike": 5000,
+          "premium": 0.04,
+          "label": "5000 PE"
+        },
+        {
+          "action": "SELL",
+          "qty": 1,
+          "opt_type": "CALL",
+          "strike": 5600,
+          "premium": 0.1,
+          "label": "5600 CE"
+        }
+      ],
+      "net_debit_per_share": 8.45,
+      "net_credit_per_share": 0,
+      "net_debit_per_lot": 2535.0,
+      "net_credit_per_lot": 0,
+      "max_profit_per_lot": 57463.91,
+      "max_loss_per_lot": 2536.09,
+      "rr": 22.66,
+      "breakeven": 5191.55,
+      "prob_of_profit": 0.142,
+      "all_strategies": [
+        {
+          "name": "Seagull",
+          "rr": 22.66,
+          "max_profit_lot": 57463.91,
+          "max_loss_lot": 2536.09,
+          "net_debit": 8.45,
+          "net_credit": 0,
+          "breakeven": 5191.55,
+          "prob": 0.142
+        },
+        {
+          "name": "Put Butterfly",
+          "rr": 22.51,
+          "max_profit_lot": 57447.45,
+          "max_loss_lot": 2552.55,
+          "net_debit": 8.51,
+          "net_credit": 0,
+          "breakeven": 5191.49,
+          "prob": 0.142
+        },
+        {
+          "name": "Bear Put Spread (tight)",
+          "rr": 22.4,
+          "max_profit_lot": 57435.41,
+          "max_loss_lot": 2564.59,
+          "net_debit": 8.55,
+          "net_credit": 0,
+          "breakeven": 5191.45,
+          "prob": 0.142
+        },
+        {
+          "name": "Bear Put Spread (at target)",
+          "rr": 22.4,
+          "max_profit_lot": 57435.41,
+          "max_loss_lot": 2564.59,
+          "net_debit": 8.55,
+          "net_credit": 0,
+          "breakeven": 5191.45,
+          "prob": 0.142
+        },
+        {
+          "name": "Long Put",
+          "rr": 22.28,
+          "max_profit_lot": 57423.16,
+          "max_loss_lot": 2576.84,
+          "net_debit": 8.59,
+          "net_credit": 0,
+          "breakeven": 5191.41,
+          "prob": 0.142
+        },
+        {
+          "name": "Put Ratio 1:2",
+          "rr": 13.77,
+          "max_profit_lot": 27968.65,
+          "max_loss_lot": 2031.35,
+          "net_debit": 6.77,
+          "net_credit": 0,
+          "breakeven": 5193.23,
+          "prob": 0.146
+        },
+        {
+          "name": "Put Diagonal (~est)",
+          "rr": 16.29,
+          "max_profit_lot": 48761.01,
+          "max_loss_lot": 2993.35,
+          "net_debit": 9.98,
+          "net_credit": 0,
+          "breakeven": 5190.02,
+          "prob": 0.139
+        },
+        {
+          "name": "Put Calendar (~est)",
+          "rr": 3.03,
+          "max_profit_lot": 1299.37,
+          "max_loss_lot": 428.76,
+          "net_debit": 1.43,
+          "net_credit": 0,
+          "breakeven": 5200,
+          "prob": 0.45
+        },
+        {
+          "name": "Bear Call Spread (credit)",
+          "rr": 0.49,
+          "max_profit_lot": 9862.13,
+          "max_loss_lot": 20137.87,
+          "net_debit": 0,
+          "net_credit": 32.87,
+          "breakeven": 5332.87,
+          "prob": 0.614
+        },
+        {
+          "name": "Put Backspread",
+          "rr": 0.07,
+          "max_profit_lot": 2031.35,
+          "max_loss_lot": 27968.65,
+          "net_debit": 0,
+          "net_credit": 6.77,
+          "breakeven": 5006.77,
+          "prob": 0.002
+        },
+        {
+          "name": "Twisted Sister",
+          "rr": 0.01,
+          "max_profit_lot": 420.37,
+          "max_loss_lot": 59579.63,
+          "net_debit": 0,
+          "net_credit": 1.4,
+          "breakeven": 4998.6,
+          "prob": 0.001
         }
       ]
     },
     {
       "symbol": "ONGC",
-      "rank": 1,
-      "status": "actionable",
+      "rank": 2,
+      "status": "watchlist",
       "setup_type": "PE Squeeze",
-      "expiry": "Jan27",
-      "dte": 32,
-      "spot_entry": 216.54,
-      "strategy_name": "Bear Put Spread (tight)",
-      "strategy_short": "Bear Spread (tight)",
+      "expiry": "Feb27",
+      "dte": 57,
+      "spot_entry": 217,
+      "strategy_name": "Seagull",
+      "strategy_short": "Seagull",
       "lot_size": 4025,
       "legs": [
         {
@@ -384,7 +488,7 @@
           "qty": 1,
           "opt_type": "PUT",
           "strike": 215,
-          "premium": 0.34,
+          "premium": 0.37,
           "label": "215 PE"
         },
         {
@@ -394,399 +498,286 @@
           "strike": 205,
           "premium": 0.0,
           "label": "205 PE"
-        }
-      ],
-      "net_debit_per_share": 0.34,
-      "net_credit_per_share": 0,
-      "net_debit_per_lot": 1368.5,
-      "net_credit_per_lot": 0,
-      "max_profit_per_lot": 38882.77,
-      "max_loss_per_lot": 1367.23,
-      "rr": 28.44,
-      "breakeven": 214.66,
-      "prob_of_profit": 0.167,
-      "all_strategies": [
-        {
-          "name": "Bear Put Spread (tight)",
-          "rr": 28.44,
-          "max_profit_lot": 38882.77,
-          "max_loss_lot": 1367.23,
-          "net_debit": 0.34,
-          "net_credit": 0,
-          "breakeven": 214.66,
-          "prob": 0.167
         },
         {
+          "action": "SELL",
+          "qty": 1,
+          "opt_type": "CALL",
+          "strike": 230,
+          "premium": 0.01,
+          "label": "230 CE"
+        }
+      ],
+      "net_debit_per_share": 0.35,
+      "net_credit_per_share": 0,
+      "net_debit_per_lot": 1408.75,
+      "net_credit_per_lot": 0,
+      "max_profit_per_lot": 38822.86,
+      "max_loss_per_lot": 1427.14,
+      "rr": 27.2,
+      "breakeven": 214.65,
+      "prob_of_profit": 0.145,
+      "all_strategies": [
+        {
           "name": "Seagull",
-          "rr": 14.04,
-          "max_profit_lot": 18787.11,
-          "max_loss_lot": 1337.89,
-          "net_debit": 0.33,
+          "rr": 27.2,
+          "max_profit_lot": 38822.86,
+          "max_loss_lot": 1427.14,
+          "net_debit": 0.35,
           "net_credit": 0,
-          "breakeven": 214.67,
-          "prob": 0.167
+          "breakeven": 214.65,
+          "prob": 0.145
+        },
+        {
+          "name": "Put Butterfly",
+          "rr": 26.39,
+          "max_profit_lot": 38780.54,
+          "max_loss_lot": 1469.46,
+          "net_debit": 0.37,
+          "net_credit": 0,
+          "breakeven": 214.63,
+          "prob": 0.145
+        },
+        {
+          "name": "Bear Put Spread (tight)",
+          "rr": 26.36,
+          "max_profit_lot": 38779.06,
+          "max_loss_lot": 1470.94,
+          "net_debit": 0.37,
+          "net_credit": 0,
+          "breakeven": 214.63,
+          "prob": 0.145
         },
         {
           "name": "Bear Put Spread (at target)",
-          "rr": 14.04,
-          "max_profit_lot": 18786.75,
-          "max_loss_lot": 1338.25,
-          "net_debit": 0.33,
+          "rr": 26.36,
+          "max_profit_lot": 38779.06,
+          "max_loss_lot": 1470.94,
+          "net_debit": 0.37,
           "net_credit": 0,
-          "breakeven": 214.67,
-          "prob": 0.167
+          "breakeven": 214.63,
+          "prob": 0.145
         },
         {
           "name": "Long Put",
-          "rr": 13.72,
-          "max_profit_lot": 18757.71,
-          "max_loss_lot": 1367.29,
-          "net_debit": 0.34,
+          "rr": 26.34,
+          "max_profit_lot": 38777.58,
+          "max_loss_lot": 1472.42,
+          "net_debit": 0.37,
           "net_credit": 0,
-          "breakeven": 214.66,
-          "prob": 0.167
+          "breakeven": 214.63,
+          "prob": 0.145
         },
         {
           "name": "Put Diagonal (~est)",
-          "rr": 7.86,
-          "max_profit_lot": 14291.01,
-          "max_loss_lot": 1817.67,
-          "net_debit": 0.45,
+          "rr": 19.89,
+          "max_profit_lot": 33937.9,
+          "max_loss_lot": 1706.69,
+          "net_debit": 0.42,
           "net_credit": 0,
-          "breakeven": 214.55,
-          "prob": 0.158
+          "breakeven": 214.58,
+          "prob": 0.142
+        },
+        {
+          "name": "Put Ratio 1:2",
+          "rr": 14.55,
+          "max_profit_lot": 18830.67,
+          "max_loss_lot": 1294.33,
+          "net_debit": 0.32,
+          "net_credit": 0,
+          "breakeven": 214.68,
+          "prob": 0.147
         },
         {
           "name": "Put Calendar (~est)",
-          "rr": 1.74,
-          "max_profit_lot": 836.11,
-          "max_loss_lot": 479.42,
-          "net_debit": 0.12,
+          "rr": 3.24,
+          "max_profit_lot": 763.52,
+          "max_loss_lot": 235.75,
+          "net_debit": 0.06,
           "net_credit": 0,
           "breakeven": 215,
           "prob": 0.45
         },
         {
           "name": "Bear Call Spread (credit)",
-          "rr": 0.1,
-          "max_profit_lot": 1834.42,
-          "max_loss_lot": 18290.58,
+          "rr": 0.3,
+          "max_profit_lot": 4678.79,
+          "max_loss_lot": 15446.21,
           "net_debit": 0,
-          "net_credit": 0.46,
-          "breakeven": 220.46,
-          "prob": 0.798
-        },
-        {
-          "name": "Twisted Sister",
-          "rr": 0.0,
-          "max_profit_lot": 92.44,
-          "max_loss_lot": 40157.56,
-          "net_debit": 0,
-          "net_credit": 0.02,
-          "breakeven": 209.98,
-          "prob": 0.007
-        }
-      ]
-    },
-    {
-      "symbol": "INDHOTEL",
-      "rank": 2,
-      "status": "watchlist",
-      "setup_type": "PE Squeeze",
-      "expiry": "Jan27",
-      "dte": 32,
-      "spot_entry": 880,
-      "strategy_name": "Put Calendar (~est)",
-      "strategy_short": "Calendar",
-      "lot_size": 100,
-      "legs": [
-        {
-          "action": "SELL",
-          "qty": 1,
-          "opt_type": "PUT",
-          "strike": 880,
-          "premium": 3.06,
-          "label": "880 PE (near 32d)"
-        },
-        {
-          "action": "BUY",
-          "qty": 1,
-          "opt_type": "PUT",
-          "strike": 880,
-          "premium": 3.37,
-          "label": "880 PE (far ~62d)"
-        }
-      ],
-      "net_debit_per_share": 0.31,
-      "net_credit_per_share": 0,
-      "net_debit_per_lot": 31.0,
-      "net_credit_per_lot": 0,
-      "max_profit_per_lot": 270.88,
-      "max_loss_per_lot": 31.03,
-      "rr": 8.73,
-      "breakeven": 880,
-      "prob_of_profit": 0.45,
-      "all_strategies": [
-        {
-          "name": "Put Calendar (~est)",
-          "rr": 8.73,
-          "max_profit_lot": 270.88,
-          "max_loss_lot": 31.03,
-          "net_debit": 0.31,
-          "net_credit": 0,
-          "breakeven": 880,
-          "prob": 0.45
-        },
-        {
-          "name": "Put Butterfly",
-          "rr": 12.07,
-          "max_profit_lot": 3693.97,
-          "max_loss_lot": 306.03,
-          "net_debit": 3.06,
-          "net_credit": 0,
-          "breakeven": 876.94,
-          "prob": 0.27
-        },
-        {
-          "name": "Seagull",
-          "rr": 12.07,
-          "max_profit_lot": 3693.91,
-          "max_loss_lot": 306.09,
-          "net_debit": 3.06,
-          "net_credit": 0,
-          "breakeven": 876.94,
-          "prob": 0.27
-        },
-        {
-          "name": "Bear Put Spread (tight)",
-          "rr": 12.07,
-          "max_profit_lot": 3693.9,
-          "max_loss_lot": 306.1,
-          "net_debit": 3.06,
-          "net_credit": 0,
-          "breakeven": 876.94,
-          "prob": 0.27
-        },
-        {
-          "name": "Bear Put Spread (at target)",
-          "rr": 12.07,
-          "max_profit_lot": 3693.9,
-          "max_loss_lot": 306.1,
-          "net_debit": 3.06,
-          "net_credit": 0,
-          "breakeven": 876.94,
-          "prob": 0.27
-        },
-        {
-          "name": "Long Put",
-          "rr": 12.06,
-          "max_profit_lot": 3693.84,
-          "max_loss_lot": 306.16,
-          "net_debit": 3.06,
-          "net_credit": 0,
-          "breakeven": 876.94,
-          "prob": 0.27
-        },
-        {
-          "name": "Put Diagonal (~est)",
-          "rr": 9.48,
-          "max_profit_lot": 3194.72,
-          "max_loss_lot": 337.13,
-          "net_debit": 3.37,
-          "net_credit": 0,
-          "breakeven": 876.63,
-          "prob": 0.262
-        },
-        {
-          "name": "Put Ratio 1:2",
-          "rr": 6.13,
-          "max_profit_lot": 1719.56,
-          "max_loss_lot": 280.44,
-          "net_debit": 2.8,
-          "net_credit": 0,
-          "breakeven": 877.2,
-          "prob": 0.277
-        },
-        {
-          "name": "Bear Call Spread (credit)",
-          "rr": 0.56,
-          "max_profit_lot": 721.8,
-          "max_loss_lot": 1278.2,
-          "net_debit": 0,
-          "net_credit": 7.22,
-          "breakeven": 887.22,
-          "prob": 0.569
+          "net_credit": 1.16,
+          "breakeven": 221.16,
+          "prob": 0.676
         },
         {
           "name": "Put Backspread",
-          "rr": 0.16,
-          "max_profit_lot": 280.44,
-          "max_loss_lot": 1719.56,
+          "rr": 0.07,
+          "max_profit_lot": 1294.33,
+          "max_loss_lot": 18830.67,
           "net_debit": 0,
-          "net_credit": 2.8,
-          "breakeven": 842.8,
+          "net_credit": 0.32,
+          "breakeven": 205.32,
           "prob": 0.0
         },
         {
           "name": "Twisted Sister",
-          "rr": 0.0,
-          "max_profit_lot": 1.9,
-          "max_loss_lot": 3998.1,
+          "rr": 0.02,
+          "max_profit_lot": 766.64,
+          "max_loss_lot": 39483.36,
           "net_debit": 0,
-          "net_credit": 0.02,
-          "breakeven": 839.98,
+          "net_credit": 0.19,
+          "breakeven": 204.81,
           "prob": 0.0
         }
       ]
     },
     {
-      "symbol": "OBEROIRLTY",
+      "symbol": "TVSMOTOR",
       "rank": 3,
       "status": "watchlist",
       "setup_type": "PE Squeeze",
-      "expiry": "Jan27",
-      "dte": 32,
-      "spot_entry": 1760,
+      "expiry": "Feb27",
+      "dte": 57,
+      "spot_entry": 4250,
       "strategy_name": "Put Calendar (~est)",
       "strategy_short": "Calendar",
-      "lot_size": 500,
+      "lot_size": 350,
       "legs": [
         {
           "action": "SELL",
           "qty": 1,
           "opt_type": "PUT",
-          "strike": 1760,
-          "premium": 6.12,
-          "label": "1760 PE (near 32d)"
+          "strike": 4250,
+          "premium": 16.17,
+          "label": "4250 PE (near 57d)"
         },
         {
           "action": "BUY",
           "qty": 1,
           "opt_type": "PUT",
-          "strike": 1760,
-          "premium": 6.74,
-          "label": "1760 PE (far ~62d)"
+          "strike": 4250,
+          "premium": 16.4,
+          "label": "4250 PE (far ~87d)"
         }
       ],
-      "net_debit_per_share": 0.62,
+      "net_debit_per_share": 0.23,
       "net_credit_per_share": 0,
-      "net_debit_per_lot": 310.0,
+      "net_debit_per_lot": 80.5,
       "net_credit_per_lot": 0,
-      "max_profit_per_lot": 2708.81,
-      "max_loss_per_lot": 310.34,
-      "rr": 8.73,
-      "breakeven": 1760,
+      "max_profit_per_lot": 5022.75,
+      "max_loss_per_lot": 80.64,
+      "rr": 62.28,
+      "breakeven": 4250,
       "prob_of_profit": 0.45,
       "all_strategies": [
         {
           "name": "Put Calendar (~est)",
-          "rr": 8.73,
-          "max_profit_lot": 2708.81,
-          "max_loss_lot": 310.34,
-          "net_debit": 0.62,
+          "rr": 62.28,
+          "max_profit_lot": 5022.75,
+          "max_loss_lot": 80.64,
+          "net_debit": 0.23,
           "net_credit": 0,
-          "breakeven": 1760,
+          "breakeven": 4250,
           "prob": 0.45
         },
         {
           "name": "Seagull",
-          "rr": 12.07,
-          "max_profit_lot": 36940.43,
-          "max_loss_lot": 3059.57,
-          "net_debit": 6.12,
+          "rr": 11.59,
+          "max_profit_lot": 64438.98,
+          "max_loss_lot": 5561.02,
+          "net_debit": 15.89,
           "net_credit": 0,
-          "breakeven": 1753.88,
-          "prob": 0.27
+          "breakeven": 4234.11,
+          "prob": 0.244
         },
         {
           "name": "Put Butterfly",
-          "rr": 12.07,
-          "max_profit_lot": 36939.66,
-          "max_loss_lot": 3060.34,
-          "net_debit": 6.12,
+          "rr": 11.42,
+          "max_profit_lot": 64363.48,
+          "max_loss_lot": 5636.52,
+          "net_debit": 16.1,
           "net_credit": 0,
-          "breakeven": 1753.88,
-          "prob": 0.27
+          "breakeven": 4233.9,
+          "prob": 0.243
         },
         {
           "name": "Bear Put Spread (at target)",
-          "rr": 12.07,
-          "max_profit_lot": 36939.02,
-          "max_loss_lot": 3060.98,
-          "net_debit": 6.12,
+          "rr": 11.39,
+          "max_profit_lot": 64351.82,
+          "max_loss_lot": 5648.18,
+          "net_debit": 16.14,
           "net_credit": 0,
-          "breakeven": 1753.88,
-          "prob": 0.27
+          "breakeven": 4233.86,
+          "prob": 0.243
         },
         {
           "name": "Long Put",
-          "rr": 12.06,
-          "max_profit_lot": 36938.35,
-          "max_loss_lot": 3061.65,
-          "net_debit": 6.12,
+          "rr": 11.37,
+          "max_profit_lot": 64338.97,
+          "max_loss_lot": 5661.03,
+          "net_debit": 16.17,
           "net_credit": 0,
-          "breakeven": 1753.88,
-          "prob": 0.27
+          "breakeven": 4233.83,
+          "prob": 0.243
         },
         {
           "name": "Bear Put Spread (tight)",
-          "rr": 8.84,
-          "max_profit_lot": 26950.7,
-          "max_loss_lot": 3049.3,
-          "net_debit": 6.1,
+          "rr": 8.43,
+          "max_profit_lot": 46934.61,
+          "max_loss_lot": 5565.39,
+          "net_debit": 15.9,
           "net_credit": 0,
-          "breakeven": 1753.9,
-          "prob": 0.27
+          "breakeven": 4234.1,
+          "prob": 0.244
         },
         {
           "name": "Put Diagonal (~est)",
-          "rr": 9.48,
-          "max_profit_lot": 31947.15,
-          "max_loss_lot": 3371.32,
-          "net_debit": 6.74,
+          "rr": 9.84,
+          "max_profit_lot": 56353.67,
+          "max_loss_lot": 5728.82,
+          "net_debit": 16.37,
           "net_credit": 0,
-          "breakeven": 1753.26,
-          "prob": 0.262
+          "breakeven": 4233.63,
+          "prob": 0.242
         },
         {
           "name": "Put Ratio 1:2",
-          "rr": 6.13,
-          "max_profit_lot": 17195.59,
-          "max_loss_lot": 2804.41,
-          "net_debit": 5.61,
+          "rr": 6.52,
+          "max_profit_lot": 30348.4,
+          "max_loss_lot": 4651.6,
+          "net_debit": 13.29,
           "net_credit": 0,
-          "breakeven": 1754.39,
-          "prob": 0.277
+          "breakeven": 4236.71,
+          "prob": 0.254
         },
         {
           "name": "Bear Call Spread (credit)",
-          "rr": 0.36,
-          "max_profit_lot": 7908.15,
-          "max_loss_lot": 22091.85,
+          "rr": 0.86,
+          "max_profit_lot": 16187.97,
+          "max_loss_lot": 18812.03,
           "net_debit": 0,
-          "net_credit": 15.82,
-          "breakeven": 1775.82,
-          "prob": 0.59
+          "net_credit": 46.25,
+          "breakeven": 4296.25,
+          "prob": 0.518
         },
         {
           "name": "Put Backspread",
-          "rr": 0.16,
-          "max_profit_lot": 2804.41,
-          "max_loss_lot": 17195.59,
+          "rr": 0.15,
+          "max_profit_lot": 4651.6,
+          "max_loss_lot": 30348.4,
           "net_debit": 0,
-          "net_credit": 5.61,
-          "breakeven": 1685.61,
-          "prob": 0.0
+          "net_credit": 13.29,
+          "breakeven": 4063.29,
+          "prob": 0.003
         },
         {
           "name": "Twisted Sister",
-          "rr": 0.01,
-          "max_profit_lot": 154.7,
-          "max_loss_lot": 19845.3,
+          "rr": 0.05,
+          "max_profit_lot": 1544.1,
+          "max_loss_lot": 33455.9,
           "net_debit": 0,
-          "net_credit": 0.31,
-          "breakeven": 1679.69,
-          "prob": 0.0
+          "net_credit": 4.41,
+          "breakeven": 4045.59,
+          "prob": 0.001
         }
       ]
     }
